@@ -63,10 +63,10 @@ const projects = [
     image: "screenshots/spacelogo.png"
   },
   {
-    name: "كوب وشوكولا",
-    desc: "لعبة خفيفة تجمع أكواب القهوة وألواح الشوكولا على لوحة واحدة. اضغط والعب من الجوال أو الحاسوب.",
+    name: "قهوة وشوكولا",
+    desc: "لعبة خفيفة تجمع القهوة والشوكولا على لوحة واحدة. الرسائل تبويب من الأعلى، واللعبة هي الصفحة الأساسية.",
     github: null,
-    netlify: "https://merry-jelly-6e39e5.netlify.app/note",
+    netlify: "https://merry-jelly-6e39e5.netlify.app/",
     image: "screenshots/cup-chocolate.jpg"
   }
 ];
