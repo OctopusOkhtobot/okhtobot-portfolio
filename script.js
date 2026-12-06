@@ -1,5 +1,12 @@
 const projects = [
   {
+    name: "كوب وشوكولا",
+    desc: "لعبة خفيفة تجمع أكواب القهوة وألواح الشوكولا على لوحة واحدة. اضغط والعب من الجوال أو الحاسوب.",
+    github: null,
+    netlify: "https://merry-jelly-6e39e5.netlify.app/note",
+    image: "screenshots/cup-chocolate.jpg"
+  },
+  {
     name: "زيتون — Olive Agent",
     desc: "تطبيق ويب لإدارة وتصميم البيوت البلاستيكية، مع أدوات لرسم مخطط البيت وتحديد الأبواب والأقواس ومناطق شتلات الزيتون.",
     github: "https://github.com/OctopusOkhtobot/Zetton",
