@@ -1,12 +1,5 @@
 const projects = [
   {
-    name: "كوب وشوكولا",
-    desc: "لعبة خفيفة تجمع أكواب القهوة وألواح الشوكولا على لوحة واحدة. اضغط والعب من الجوال أو الحاسوب.",
-    github: null,
-    netlify: "https://merry-jelly-6e39e5.netlify.app/note",
-    image: "screenshots/cup-chocolate.jpg"
-  },
-  {
     name: "زيتون — Olive Agent",
     desc: "تطبيق ويب لإدارة وتصميم البيوت البلاستيكية، مع أدوات لرسم مخطط البيت وتحديد الأبواب والأقواس ومناطق شتلات الزيتون.",
     github: "https://github.com/OctopusOkhtobot/Zetton",
@@ -42,11 +35,11 @@ const projects = [
     image: "screenshots/olive-game.png"
   },
   {
-    name: "مدرب التجويد",
-    desc: "تطبيق تعليمي لتعلم قواعد التجويد بطريقة تفاعلية ومرئية.",
-    github: "https://github.com/OctopusOkhtobot/Tjweed",
-    netlify: null,
-    image: "screenshots/tjweed.png"
+    name: "مدرب التجويد الذكي",
+    desc: "تعلّم أحكام النون الساكنة والتنوين برواية حفص عن عاصم مع تلاوة الشيخ الحصري، وتدرّب مع دانة.",
+    github: null,
+    netlify: "https://glittery-dasik-5202ea.netlify.app/",
+    image: "screenshots/dana.jpg"
   },
   {
     name: "عيادة الأسنان (نسخة أخرى)",
@@ -54,6 +47,27 @@ const projects = [
     github: "https://github.com/OctopusOkhtobot/sann",
     netlify: "https://dentistarabi.netlify.app/",
     image: "screenshots/dentistarabi.png"
+  },
+  {
+    name: "زاحف بصري",
+    desc: "إضافة تقرأ صورة أساسية ثم تفتح من ثلاثة إلى عشرة فروع. للصور، أو لموقعك على غيت هب.",
+    github: null,
+    netlify: "https://cobalt-sand-tulip-urban.grok.me/",
+    image: "screenshots/swarm.jpg"
+  },
+  {
+    name: "SpaceLogo — شعارات موشن",
+    desc: "أفكار لشعارات متحركة. استخدم شعاراً جاهزاً أو اسمك، اختر فيديو للخلفية، وحرّك أجزاء الشعار. لأفكار أفضل سجّل الشاشة.",
+    github: "https://github.com/OctopusOkhtobot/SpaceLogo",
+    netlify: "https://octopusokhtobot.github.io/SpaceLogo/",
+    image: "screenshots/spacelogo.png"
+  },
+  {
+    name: "كوب وشوكولا",
+    desc: "لعبة خفيفة تجمع أكواب القهوة وألواح الشوكولا على لوحة واحدة. اضغط والعب من الجوال أو الحاسوب.",
+    github: null,
+    netlify: "https://merry-jelly-6e39e5.netlify.app/note",
+    image: "screenshots/cup-chocolate.jpg"
   }
 ];
 
